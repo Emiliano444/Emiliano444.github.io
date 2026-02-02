@@ -1,0 +1,59 @@
+<!--
+Asignatura: programación web
+Practica: Formulario con validación
+Nombre: Jose Emiliano Meneses Reyes
+-->
+
+<!DOCTYPE html>
+
+<!--Iniciado de la pagina-->
+<html>
+
+
+<!--lectura de documentos javascritp y css-->
+<head>
+
+    <title>Formulario HTML</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="scripts.js" defer></script>
+</head>
+
+<!--Estructura de la pagina -->
+<body>
+    <form id="form" novalidate>
+        <fieldset>
+            <legend>Ingrese sus datos:</legend>
+            <!--Etiqueta de nombre -->
+            <label for="name">Nombre Completo:</label>
+            <input type="text" id="name" name="name" required >
+            <!--Etiqueta de correo -->
+            <label for="email">Correo Electronico:</label>
+            <input type="email" id="email" name="email" required />
+            <!--Etiqueta de contraseña -->
+            <label for="password">Clave:</label>
+            <input type="password" id="password" name="password" required />
+            <label for="confirmpassword">Confirme la clave:</label>
+            <input type="password" id="confirmpassword" name="confirmpassword" required />
+            <!--Etiqueta de genero -->
+            <label>Genero:</label>
+            <div class="grupo_de_genero">
+                <input type="radio" name="gender" value="male" id="male" required />
+                <label for="male">Masculino</label>
+                <input type="radio" name="gender" value="female" id="female" />
+                <label for="female">Femenino</label>
+                <input type="radio" name="gender" value="others" id="others" />
+                <label for="others">Otro</label>
+            </div>
+            <!--Etiqueta de fecha de nacimiento -->
+            <label for="dob">Fecha de nacimiento:</label>
+            <input type="date" id="dob" name="dob" required />
+            <label for="address">Direccion:</label>
+            <textarea id="address" name="address" ></textarea>
+            <input type="submit" value="submit"/>
+            <p class="warnings" id="warnings"></p>
+        </fieldset>
+    </form>
+ <!--Finaliza estructura-->   
+</body>
+<!--Finaliza pagina-->
+</html>
